@@ -75,7 +75,7 @@ Our research focuses on fundamental theory, numerical algorithms, and machine le
 ## For Group Members · Code Release Guidelines
 
 * **Standard Repository Template**: When publishing paper codes under `RCCEG-APM`, please use our standardized template repository [`RCCEG-Github-Template`](https://github.com/RCCEG-APM/RCCEG-Github-Template).
-* **Repository Naming**: Name your repository after the method abbreviation or paper acronym (e.g., `MRIDR`).
+* **Repository Naming**: Name your repository after the method abbreviation or paper acronym (e.g., `MTIDR`).
 
 ---
 
