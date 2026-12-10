@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <img src="https://github.com/RCCEG-APM/.github/blob/main/assets/rcceg.png?raw=true" width="260" alt="RCCEG Logo">
+  <img src="https://github.com/RCCEG-APM/.github/blob/main/assets/rcceg.png?raw=true" width="460" alt="RCCEG Logo">
 </p>
 
 <div align="center">
