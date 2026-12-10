@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <img src="https://github.com/RCCEG-APM/.github/blob/main/assets/rcceg.png?raw=true" width="260" alt="计算与勘探地球物理研究中心标志">
+  <img src="https://github.com/RCCEG-APM/.github/blob/main/assets/rcceg.png?raw=true" width="460" alt="计算与勘探地球物理研究中心标志">
 </p>
 
 <div align="center">
