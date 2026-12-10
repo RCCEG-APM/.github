@@ -75,7 +75,7 @@
 ### 组内代码发布规范
 
 * **标准仓库模板**：组内成员在 `RCCEG-APM` 下发布论文代码时，请使用统一模板仓库 [`RCCEG-Github-Template`](https://github.com/RCCEG-APM/RCCEG-Github-Template)。
-* **仓库命名规范**：建议以方法英文缩写或论文简称命名仓库（例如 `DiffSeparation`、`Meta-Processing`）。
+* **仓库命名规范**：建议以方法英文缩写或论文简称命名仓库（例如 `MTIDR`）。
 
 ---
 
