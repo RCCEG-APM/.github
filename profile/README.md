@@ -1,11 +1,11 @@
 <div align="right">
 
-🌐 **English** &nbsp;|&nbsp; [简体中文](https://github.com/RCCEG-APM/.github/blob/main/profile/README_zh.md)
+🌐 **English** &nbsp;|&nbsp; [简体中文 ↓](#中文版)
 
 </div>
 
 <p align="center">
-  <img src="/assets/rcceg.png" width="260" alt="RCCEG Logo">
+  <img src="https://github.com/RCCEG-APM/.github/blob/main/assets/rcceg.png?raw=true" width="260" alt="RCCEG Logo">
 </p>
 
 <div align="center">
@@ -25,7 +25,7 @@
   <a href="mailto:luomj@whigg.ac.cn">
     <img src="https://img.shields.io/badge/Email-luomj%40whigg.ac.cn-2A62BF.svg?logo=minutemailer&logoColor=white" alt="Email">
   </a>
-  <a href="https://github.com/RCCEG-APM/.github/blob/main/profile/README_zh.md">
+  <a href="#中文版">
     <img src="https://img.shields.io/badge/语言-简体中文-B83A26.svg" alt="简体中文">
   </a>
 </p>
@@ -36,9 +36,9 @@
 
 ## Our Mission · Imaging Earth’s Depths
 
-To address critical national needs for oil and gas resources, the **Research Center of Computational and Exploration Geophysics (RCCEG)** conducts fundamental and applied basic research on frontier problems in exploration geophysics worldwide. Through close collaboration among universities, research institutes, and industry partners, we bridge theoretical innovation, cutting-edge technology development, and practical field applications.
+To address critical national needs for oil and gas resources, the <strong>Research Center of Computational and Exploration Geophysics (RCCEG)</strong> conducts fundamental and applied basic research on frontier problems in exploration geophysics worldwide. Through close collaboration among universities, research institutes, and industry partners, we bridge theoretical innovation, cutting-edge technology development, and practical field applications.
 
-We focus on developing **high-accuracy, high-resolution seismic processing and imaging methods** for complex geological structures, supporting deep-Earth and deep-sea exploration strategies and driving breakthroughs in ultra-deep hydrocarbon seismic exploration.
+We focus on developing <strong>high-accuracy, high-resolution seismic processing and imaging methods</strong> for complex geological structures, supporting deep-Earth and deep-sea exploration strategies and driving breakthroughs in ultra-deep hydrocarbon seismic exploration.
 
 ---
 
@@ -55,12 +55,12 @@ Our research focuses on fundamental theory, numerical algorithms, and machine le
 
 ## People
 
-* **Center Director / Principal Investigator**
-  * **Weijian Mao (毛伟建)** — Research Professor, Innovation Academy for Precision Measurement Science and Technology, CAS
-* **Associate Professors**
-  * **Wei Ouyang (欧阳威)** — Seismic inverse-scattering migration & inversion, real harmonic analysis (`ouyangwei@whigg.ac.cn`)
-  * **Huan Song (宋欢)** — High-resolution seismic data processing, ionospheric modeling & inversion (`songhuan@apm.ac.cn`)
-  * **Lingli Gao (高玲利)** — Near-surface imaging with surface waves, seismic waveform inversion (`gaolingli@apm.ac.cn`)
+| Name | Role | Research Interests | Contact |
+| :--- | :--- | :--- | :--- |
+| **Weijian Mao** (毛伟建) | Professor, Center Director | Seismic wave propagation, high-resolution seismic imaging, FWI, and deep-earth exploration | wjmao@whigg.ac.cn |
+| **Wei Ouyang** (欧阳威) | Associate Professor | Seismic migration imaging, full-waveform inversion, and computational geophysics | ouyangwei@apm.ac.cn |
+| **Huan Song** (宋欢) | Associate Professor | AI for geophysics, seismic signal processing, and deep generative modeling | songhuan@apm.ac.cn |
+| **Lingli Gao** (高玲利) | Associate Professor | Numerical wavefield simulation, anisotropic media modeling, and seismic inversion | gaolingli@apm.ac.cn |
 
 ---
 
